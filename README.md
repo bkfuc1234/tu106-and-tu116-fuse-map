@@ -2,7 +2,7 @@
 -Xin chào mọi người, như tiêu đề thì em đang tìm cách để mở khóa xuát hình và pcie gen 3 cho 30hx và 40hx.  
 -Từ nghiên cứu của Kate về mở khóa tính năng của CMP 170HX [Unlock 170HX](https://blog.kate.land/posts/using-voltage-glitching-to-unlock-the-a100/), thì em đoán rằng ta có thể tận dụng "fuseless fuse" để mở khóa xuất hình và pcie gen 3  
 -Nhưng điều này em chưa thể khẳng định được vì vậy em cần thêm dữ kiện từ các vga khác cùng chip với 30hx và 40hx(tu106 và tu116). Vì vậy em muốn nhờ sự giúp đỡ của mọi người  
--Mọi người có thể giúp em bàng cách in ra cấu hình fuse của của gpu mình miễn là cùng chip với 30hx và 40hx là được  
+-Mọi người có thể giúp em bằng cách in ra cấu hình fuse của của gpu mình miễn là cùng chip với 30hx và 40hx là được  
 -Em ưu tiên card "chính đạo" trước ạ(gtx 1660, 1660 super 1660 ti, ...; rtx 2060, 2060 super, 2070, ...).  
 # Hưỡng dẫn
 -Đầu tiên mọi người tải file tu106_dump.sh hoặc tu116_dump.sh(Nếu mọi người dùng windows thì dùng linux usb-live giúp em, tool này chỉ chạy trên linux thôi ạ:v)  
