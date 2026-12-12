@@ -1,6 +1,6 @@
 # tu106-v-tu116-fuse-map: Tìm cách mở xuất hình và pcie gen 3 cho 30hx và 40hx
 -Xin chào mọi người, như tiêu đề thì em đang tìm cách để mở khóa xuát hình và pcie gen 3 cho 30hx và 40hx.  
--Từ nghiên cứu của Kate để mở khóa CMP 170hx [Unlock 170Hx](https://blog.kate.land/posts/using-voltage-glitching-to-unlock-the-a100/), thì em nhận thấy rằng ta có thể tận dụng "fuseless fuse" để mở khóa xuất hình và pcie gen 3  
+-Từ nghiên cứu của Kate để mở khóa CMP 170hx [Unlock 170Hx](https://blog.kate.land/posts/using-voltage-glitching-to-unlock-the-a100/), thì em đoán rằng ta có thể tận dụng "fuseless fuse" để mở khóa xuất hình và pcie gen 3  
 -Nhưng điều này em chưa thể khẳng định được vì vậy em cần thêm dữ kiện từ các vga khác cùng chip với 30hx và 40hx(tu106 và tu116). Vì vậy em muốn nhờ sự giúp đỡ của mọi người  
 -Mọi người có thể giúp em bàng cách in ra cấu hình của của gpu mình miễn là cùng chip với 30hx và 40hx là được  
 -Em ưu tiên card "chính đạo" trước ạ.  
