@@ -5,7 +5,7 @@
 -Mọi người có thể giúp em bàng cách in ra cấu hình fuse của của gpu mình miễn là cùng chip với 30hx và 40hx là được  
 -Em ưu tiên card "chính đạo" trước ạ(gtx 1660, 1660 super 1660 ti, ...; rtx 2060, 2060 super, 2070, ...).  
 # Hưỡng dẫn
--Đầu tiên mọi người tải file tu106_dump.sh hoặc tu116_dump.sh(Nếu mọi người dùng windows thì dùng usb-live giúp em)  
+-Đầu tiên mọi người tải file tu106_dump.sh hoặc tu116_dump.sh(Nếu mọi người dùng windows thì dùng linux usb-live giúp em, tool này chỉ chạy trên linux thôi ạ:v)  
 -Nếu mọi người lo lắng tính bảo mật thì có thể dùng AI hoặc tự kiểm tra cũng được, code không dài lắm đâu(thật ra cái này là từ tool của bên [tu102-fuse-map](https://github.com/lx52534/tu102-fuse-map/tree/main) em nhờ Claude-AI viết lại cho tu106 với 116, mọi người thông cảm, em không rành viết code về mảng này lắm)  
 -Sau đó chạy sẽ ra file "Send this file", mọi người gửi qua github issue lên cho em là được ạ  
 -Em xin chân thành cảm ơn sự giúp đỡ của mọi người  
