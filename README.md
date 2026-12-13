@@ -7,14 +7,14 @@
 # Hưỡng dẫn
 *Windows  
 -Đầu tiên mọi người tải công cụ ssdiag ở trên trang [nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker).  
--Sau đó chạy lệnh này trên cmd: ssdiag-x86_64-windows.exe --fuserows --fuse-window --fuse-json fuse.json.
+-Sau đó chạy lệnh này trên cmd: ssdiag-x86_64-windows-0.8.24.exe --fuserows --fuse-window --fuse-json fuse.json.
 -Nó sẽ tạo ra file fuse.json, mọi người gửi lên github issue là được ạ  
 
 *Linux  
 -Đầu tiên mọi người tải file tu106_dump.sh hoặc tu116_dump.sh  
--Nếu mọi người lo lắng tính bảo mật thì có thể dùng AI hoặc tự kiểm tra cũng được, code không dài lắm đâu(thật ra cái này là từ tool của bên [tu102-fuse-map](https://github.com/lx52534/tu102-fuse-map/tree/main) em nhờ Claude-AI viết lại cho tu106 với tu116, mọi người thông cảm, em không rành viết code về mảng này lắm)  
+-Nếu mọi người lo lắng tính bảo mật thì có thể dùng AI hoặc tự kiểm tra cũng được, code không dài lắm đâu(thật ra cái này là từ tool của bên [tu102-fuse-map](https://github.com/lx52534/tu102-fuse-map/tree/main) em nhờ Claude-AI viết lại cho tu106 với tu116, mọi người thông cảm, em không rành viết code về mảng này lắm:v)  
 -Sau đó chạy sẽ ra file ~/tu116_fuse_results/SEND_THIS_FILE.txt hoặc ~/tu106_fuse_results/SEND_THIS_FILE.txt, mọi người gửi qua github issue lên cho em là được ạ  
 
--Nếu được thì mọi người cô dùng Linux hoặc Linux usb-live giúp em với, bên Linux thì những thông tin về fuse đầy đủ hơn ạ:v 
+-Nếu được thì mọi người cố dùng Linux hoặc Linux usb-live giúp em với, bên Linux thì những thông tin về fuse đầy đủ hơn ạ:v 
 -Em xin chân thành cảm ơn sự giúp đỡ của mọi người  
 (Đây là lần đầu em tạo github repository nên còn nhiều bỡ ngỡ, mọi người thông cảm giúp em nhé)  
