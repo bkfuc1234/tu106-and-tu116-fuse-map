@@ -14,7 +14,7 @@
 # Hưỡng dẫn
 *Windows  
 -Đầu tiên mọi người tải công cụ ssdiag ở trên trang [nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker), nó ở phần Releases ấy ạ.  
--Sau đó chạy lệnh này trên cmd: “ssdiag-x86_64-windows-x.xx.xx.exe --fuserows --fuse-window --fuse-json fuse.json”.  
+-Sau đó chạy lệnh này trên cmd(chạy dưới quyền admin): “ssdiag-x86_64-windows-x.xx.xx.exe --fuserows --fuse-window --fuse-json fuse.json”.  
 -Nó sẽ tạo ra file fuse.json, mọi người gửi lên github issue là được ạ  
 
 *Linux  
