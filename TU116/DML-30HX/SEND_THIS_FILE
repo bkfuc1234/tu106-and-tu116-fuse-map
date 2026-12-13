@@ -1,16 +1,16 @@
-# tu116_fuse_dump v4.1  2026-12-11  kernel 7.2.14-arch1-1
+# tu116_fuse_dump v4.2  2026-12-13  kernel 7.2.14-arch1-1
 # drivers: nvidia 
 # NVRM version: NVIDIA UNIX x86_64 Kernel Module  620.73.04  Fri Nov 13 23:46:14 U
 
 ################ GPU 0000:01:00.0  NVIDIA Corporation TU116 [CMP 30HX] (rev a1)  NVIDIA CMP 30HX
 # TU116 fuse dump report (SHARE version, per-die data redacted)
-tool v3   die fingerprint (truncated sha256 of all rows): 9e57974c2a2ca7fc
+tool v4   die fingerprint (truncated sha256 of all rows): 9e57974c2a2ca7fc
 device: bdf=0000:01:00.0 device=10de:2189 subsys=1043:8805 driver=nvidia
 card.name: NVIDIA CMP 30HX
 card.vbios: 90.16.58.00.21
 card.memory_total: 6144 MiB
 card.ecc_mode: [N/A]
-card.pcie_link: 2.5 GT/s PCIe x16 (max 2.5 GT/s PCIe x16)
+card.pcie_link: 5.0 GT/s PCIe x16 (max 2.5 GT/s PCIe x16)
 card.lspci_name: NVIDIA Corporation TU116 [CMP 30HX] (rev a1)
 card.model_pci_ids: TU116 [CMP 30HX]
 card.board_vendor: ASUSTeK Computer Inc.
@@ -19,19 +19,26 @@ boot0=168000a1   burn lock: FUSEWDATA_PLM=ffffff8f WDATA_WR_SECURE=00000001  -> 
 end: ctrl=c0040000 addr=000000ff wdata=00000000 rows=256 pass_diff=0
 checks: two passes (ascending/descending) differ in 0 rows; FUSERDATA before run matches a row: yes (matches the row it was left at, as after boot); register list complete: True
 
-## Factory configuration (normal for this model; from status registers)
-disabled GPCs : [3, 4, 5]   disabled FBPs: [3, 4, 5]   disabled FBIO: none
-disabled TPCs : GPC0.TPC0, GPC0.TPC4, GPC0.TPC5, GPC1.TPC4, GPC1.TPC5, GPC2.TPC4, GPC2.TPC5, GPC3.TPC0, GPC3.TPC1, GPC3.TPC2, GPC3.TPC3, GPC3.TPC4, GPC3.TPC5, GPC4.TPC0, GPC4.TPC1, GPC4.TPC2, GPC4.TPC3, GPC4.TPC4, GPC4.TPC5, GPC5.TPC0, GPC5.TPC1, GPC5.TPC2, GPC5.TPC3, GPC5.TPC4, GPC5.TPC5  -> 22 SM
-disabled L2   : FBP3.LTC0, FBP3.LTC1, FBP4.LTC0, FBP4.LTC1, FBP5.LTC0, FBP5.LTC1  -> 6 of 12 L2 slices (bus estimate 192-bit)
+## Floorsweep state (status registers; unit counts from the die's own PTOP registers)
+geometry      : 3 GPCs x 4 TPCs, 3 FBPs x 2 LTCs
+disabled GPCs : none   disabled FBPs: none   disabled FBIO: none
+mask bits set for units this die does not have (not real disables): GPC slots [3, 4, 5]; FBP slots [3, 4, 5, 6, 7]; TPC slots GPC0.TPC4, GPC0.TPC5, GPC1.TPC4, GPC1.TPC5, GPC2.TPC4, GPC2.TPC5
+disabled TPCs : GPC0.TPC0  -> 22 SM
+disabled L2   : none  -> 6 of 6 L2 slices (bus estimate 192-bit)
 0x021c00      : 0x0000
+PTOP floorsweep status (0x022470): TPC
+
+## Fuse layout
+FF rows 96-184, IFF rows 185-255
 
 ## Map check (FF chain 1)
-predicted bits : [134, 138, 139, 144, 145, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 226, 227, 228, 229, 230, 231]
-actual bits    : [244, 245]
-bits outside the 3 known fields: [37, 80, 81, 82, 83, 84, 126]
-RESULT: MISMATCH - expected, since this map was built for TU102, not TU116
+predicted bits : []
+actual bits    : []
+chain 1 bits outside the TU102 position map: [37, 80, 81, 82, 83, 84, 126, 244, 245]
+RESULT: not applicable - the TU102 bit-position map does not hold for TU116 (all chain 1 bits listed as unmapped)
 
 ## Status registers
+  021050 00ff00b9
   0210f4 ffffff8f
   0210f8 ffffffff
   0210fc ffffffff
@@ -54,11 +61,18 @@ RESULT: MISMATCH - expected, since this map was built for TU102, not TU116
   021d7c 00000003
   021d80 00000003
   021d84 00000003
+  02241c 00000081
+  022430 00000003
+  022434 00000004
   022438 00000003
+  02243c 00000003
   022450 00000002
+  022454 00000006
   022458 00000001
+  02245c 00000002
+  022470 00000001
 
-## FF records (rows 96-176, bit5 = 0): row raw chain block value
+## FF records (rows 96-184, bit5 = 0): row raw chain block value
    96 04000082 chain= 2 block=   2 value=0400
    97 002000c2 chain= 2 block=   3 value=0020
    98 60000182 chain= 2 block=   6 value=6000
@@ -633,7 +647,7 @@ RESULT: MISMATCH - expected, since this map was built for TU102, not TU116
   021c10 00000001
   021c1c 00000038
   021c24 00000007
-  021c38 REDACTED
+  021c38 00000031
   021c3c 00000030
   021c40 00000030
   021c44 0000003f
@@ -678,4 +692,4 @@ RESULT: MISMATCH - expected, since this map was built for TU102, not TU116
   022464 00000001
   022470 00000001
 
-SUMMARY-JSON: {"v":3,"fingerprint":"9e57974c2a2ca7fc","card":{"name":"NVIDIA CMP 30HX","vbios":"90.16.58.00.21","memory_total":"6144 MiB","ecc_mode":"[N/A]","pcie_link":"2.5 GT/s PCIe x16 (max 2.5 GT/s PCIe x16)","lspci_name":"NVIDIA Corporation TU116 [CMP 30HX] (rev a1)","model_pci_ids":"TU116 [CMP 30HX]","board_vendor":"ASUSTeK Computer Inc.","vram_from_gpu_register":"6144 MiB"},"device":"10de:2189","subsys":"1043:8805","driver":"nvidia","boot0":"168000a1","lock":"production","wplm":"ffffff8f","wsec":1,"rows_read":true,"pass_diff":0,"consistent":true,"gpc_disabled":[3,4,5],"fbp_disabled":[3,4,5],"fbio_disabled":[],"tpc_disabled":["GPC0.TPC0","GPC0.TPC4","GPC0.TPC5","GPC1.TPC4","GPC1.TPC5","GPC2.TPC4","GPC2.TPC5","GPC3.TPC0","GPC3.TPC1","GPC3.TPC2","GPC3.TPC3","GPC3.TPC4","GPC3.TPC5","GPC4.TPC0","GPC4.TPC1","GPC4.TPC2","GPC4.TPC3","GPC4.TPC4","GPC4.TPC5","GPC5.TPC0","GPC5.TPC1","GPC5.TPC2","GPC5.TPC3","GPC5.TPC4","GPC5.TPC5"],"l2_disabled":["FBP3.LTC0","FBP3.LTC1","FBP4.LTC0","FBP4.LTC1","FBP5.LTC0","FBP5.LTC1"],"sm":22,"l2_slices":6,"bus_bits_estimate":192,"reg_021c00":"0x000","chain1_bits":[244,245,37,80,81,82,83,84,126],"map":"MISMATCH - expected, since this map was built for TU102, not TU116"}
+SUMMARY-JSON: {"v":4,"fingerprint":"9e57974c2a2ca7fc","card":{"name":"NVIDIA CMP 30HX","vbios":"90.16.58.00.21","memory_total":"6144 MiB","ecc_mode":"[N/A]","pcie_link":"5.0 GT/s PCIe x16 (max 2.5 GT/s PCIe x16)","lspci_name":"NVIDIA Corporation TU116 [CMP 30HX] (rev a1)","model_pci_ids":"TU116 [CMP 30HX]","board_vendor":"ASUSTeK Computer Inc.","vram_from_gpu_register":"6144 MiB"},"device":"10de:2189","subsys":"1043:8805","driver":"nvidia","boot0":"168000a1","lock":"production","wplm":"ffffff8f","wsec":1,"rows_read":true,"pass_diff":0,"consistent":true,"geometry":[3,4,3,2],"geometry_from_registers":true,"ff_rows":[96,184],"iff_rows":[185,255],"ff_bounds_from_register":true,"gpc_disabled":[],"fbp_disabled":[],"fbio_disabled":[],"tpc_disabled":["GPC0.TPC0"],"l2_disabled":[],"gpc_absent_slots":[3,4,5],"fbp_absent_slots":[3,4,5,6,7],"tpc_absent_slots":["GPC0.TPC4","GPC0.TPC5","GPC1.TPC4","GPC1.TPC5","GPC2.TPC4","GPC2.TPC5"],"sm":22,"l2_slices":6,"l2_total":6,"bus_bits_estimate":192,"reg_021c00":"0x000","ptop_floorsweep":["TPC"],"chain1_bits":[37,80,81,82,83,84,126,244,245],"map":"not applicable - the TU102 bit-position map does not hold for TU116 (all chain 1 bits listed as unmapped)"}
