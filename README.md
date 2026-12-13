@@ -10,6 +10,7 @@
 # Mục tiêu của repo này:
 -Chứng minh tính khả thi của dự án thông qua việc chứng minh các fuse liên quan đến nhân xuất hình, pcie và device id là fuseless fuse.  
 -Là tài liệu tham khảo sau này cho những ai có hứng thú với dự án này
+-Tình trạng dự án ở STATUS.md  
     
 # Hưỡng dẫn
 *Windows  
