@@ -23,5 +23,6 @@
 -Sau đó chạy sẽ ra file ~/tu116_fuse_results/SEND_THIS_FILE.txt hoặc ~/tu106_fuse_results/SEND_THIS_FILE.txt, mọi người gửi qua github issue lên cho em là được ạ  
 
 -Nếu được thì mọi người ưu tiên dùng Linux hoặc Linux usb-live giúp em với, bên Linux thì những thông tin về fuse đầy đủ hơn ạ:v  
+-Tình trạng dự án em để ở [STATUS](STATUS.md).  
 -Em xin chân thành cảm ơn sự giúp đỡ của mọi người  
 (Đây là lần đầu em tạo github repository nên còn nhiều bỡ ngỡ, mọi người thông cảm giúp em nhé).  
