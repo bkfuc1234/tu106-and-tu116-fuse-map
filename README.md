@@ -8,7 +8,7 @@
 -Em ưu tiên card "chính đạo" trước ạ(gtx 1660, 1660 super, 1660 ti, ...; rtx 2060, 2060 super, 2070, ...). Nhưng nếu mọi người dùng 30hx/40hx thì cũng có thể gửi được nhé.  
 # Hưỡng dẫn
 *Windows  
--Đầu tiên mọi người tải công cụ ssdiag ở trên trang [nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker).  
+-Đầu tiên mọi người tải công cụ ssdiag ở trên trang [nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker), nó ở phần Release ấy ạ.  
 -Sau đó chạy lệnh này trên cmd: ssdiag-x86_64-windows-x.xx.xx.exe --fuserows --fuse-window --fuse-json fuse.json.
 -Nó sẽ tạo ra file fuse.json, mọi người gửi lên github issue là được ạ  
 
