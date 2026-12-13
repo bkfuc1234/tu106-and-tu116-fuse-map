@@ -10,8 +10,7 @@
 # Mục tiêu của repo này:
 -Chứng minh tính khả thi của dự án thông qua việc chứng minh các fuse liên quan đến nhân xuất hình, pcie và device id là fuseless fuse.  
 -Là tài liệu tham khảo sau này cho những ai có hứng thú với dự án này
--Tình trạng dự án ở STATUS.md  
-    
+
 # Hưỡng dẫn
 *Windows  
 -Đầu tiên mọi người tải công cụ ssdiag ở trên trang [nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker), nó ở phần Releases ấy ạ.  
