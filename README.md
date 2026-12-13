@@ -6,6 +6,11 @@
 -Nhưng những điều em nói ở trên chưa thể khẳng định được vì chưa có đủ thông tin. Bởi vậy em cần thêm dữ kiện từ các vga khác cùng chip với 30hx và 40hx(tu106 và tu116). Vì vậy em muốn nhờ sự giúp đỡ của mọi người để tạo ra "fuse map" hoàn chỉnh cho 2 con chip này.  
 -Mọi người có thể giúp em bằng cách in ra cấu hình fuse của của gpu mình miễn là cùng chip với 30hx và 40hx là được  
 -Em ưu tiên card "chính đạo" trước ạ(gtx 1660, 1660 super, 1660 ti, ...; rtx 2060, 2060 super, 2070, ...). Nhưng nếu mọi người dùng 30hx/40hx thì cũng có thể gửi được nhé.  
+
+# Mục tiêu của repo này:
+-Chứng minh tính khả thi của dự án thông qua việc chứng minh các fuse liên quan đến nhân xuất hình, pcie và device id là fuseless fuse.  
+-Là tài liệu tham khảo sau này cho những ai có hứng thú với dự án này
+    
 # Hưỡng dẫn
 *Windows  
 -Đầu tiên mọi người tải công cụ ssdiag ở trên trang [nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker), nó ở phần Releases ấy ạ.  
