@@ -3,7 +3,7 @@
 -Từ nghiên cứu của Kate về mở khóa tính năng của CMP 170HX [Using voltage glitching to unleash the A100 in my mining card](https://blog.kate.land/posts/using-voltage-glitching-to-unlock-the-a100/), thì em đoán rằng ta có thể mở khóa xuất hình và pcie gen 3 thông qua "fuseless fuse".  
 -Về chi tiết cách thức để mở khóa thì em xin phép không giải thích vì nó khá dài vả lại em cũng chưa hiểu hết các chi tiết về chủ đề này. Nếu mọi người muốn tìm hiểu thì có thể đọc blog của Kate [Using voltage glitching to unleash the A100 in my mining card](https://blog.kate.land/posts/using-voltage-glitching-to-unlock-the-a100/) hoặc xem video này [Tricking an NVIDIA GPU Into Hacking Itself
 ](https://www.youtube.com/watch?v=CDCFbqKgI_w).  
--Nhưng điều trên em chưa thể khẳng định được vì chưa có đủ thông tin. Bởi vậy em cần thêm dữ kiện từ các vga khác cùng chip với 30hx và 40hx(tu106 và tu116). Vì vậy em muốn nhờ sự giúp đỡ của mọi người để tạo ra "fuse map" hoàn chỉnh cho 2 con chip này.  
+-Nhưng những điều em nói ở trên chưa thể khẳng định được vì chưa có đủ thông tin. Bởi vậy em cần thêm dữ kiện từ các vga khác cùng chip với 30hx và 40hx(tu106 và tu116). Vì vậy em muốn nhờ sự giúp đỡ của mọi người để tạo ra "fuse map" hoàn chỉnh cho 2 con chip này.  
 -Mọi người có thể giúp em bằng cách in ra cấu hình fuse của của gpu mình miễn là cùng chip với 30hx và 40hx là được  
 -Em ưu tiên card "chính đạo" trước ạ(gtx 1660, 1660 super, 1660 ti, ...; rtx 2060, 2060 super, 2070, ...). Nhưng nếu mọi người dùng 30hx/40hx thì cũng có thể gửi được nhé.  
 # Hưỡng dẫn
