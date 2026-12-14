@@ -1,4 +1,4 @@
-# tu106-and-tu116-fuse-map: Tìm cách mở xuất hình và pcie gen 3 cho 30hx và 40hx
+# tu106-and-tu116-fuse-map: kiểm tra tính khả thi của việc mở xuất hình và pcie gen 3 cho 30hx và 40hx
 -Xin chào mọi người, như tiêu đề thì em đang kiểm tra tính khả thi của việc mở khóa xuát hình, pcie gen 3 và thay đổi device id cho 30hx và 40hx.  
 -Từ nghiên cứu của Kate về mở khóa tính năng của CMP 170HX [Using voltage glitching to unleash the A100 in my mining card](https://blog.kate.land/posts/using-voltage-glitching-to-unlock-the-a100/), thì em đoán rằng ta có thể mở khóa xuất hình và pcie gen 3 thông qua "fuseless fuse".  
 -Về chi tiết cách thức để mở khóa thì em xin phép không giải thích vì nó khá dài vả lại em cũng chưa hiểu hết các chi tiết về chủ đề này. Nếu mọi người muốn tìm hiểu thì có thể đọc blog của Kate [Using voltage glitching to unleash the A100 in my mining card](https://blog.kate.land/posts/using-voltage-glitching-to-unlock-the-a100/) hoặc xem video này [Tricking an NVIDIA GPU Into Hacking Itself
