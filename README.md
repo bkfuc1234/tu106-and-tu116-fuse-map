@@ -11,6 +11,8 @@
 -Chứng minh tính khả thi của dự án thông qua việc chứng minh các tính năng như: nhân xuất hình, pcie, device id,... được trỏ đến bởi fuseless fuse.  
 -Là tài liệu tham khảo sau này cho những ai có hứng thú với dự án này
 
+# Tình trạng dự án: chưa thể kết luận.  
+
 # Hưỡng dẫn
 *Windows  
 -Đầu tiên mọi người tải công cụ ssdiag ở trên trang [nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker), nó ở phần Releases ấy ạ.  
@@ -23,7 +25,6 @@
 -Chạy lệnh chmod +x ./tu1x6_fuse_dump.sh.    
 -Chạy lệnh sudo ./tu1x6_fuse_dump.sh.  
 -Sau đó nó sẽ ra file ~/tu116_fuse_results/SEND_THIS_FILE.txt hoặc ~/tu106_fuse_results/SEND_THIS_FILE.txt, mọi người gửi qua github issue lên cho em là được ạ  
-
--Tình trạng dự án: chưa thể kết luận. 
+    
 -Em xin chân thành cảm ơn sự giúp đỡ của mọi người  
 (Đây là lần đầu em tạo github repository nên còn nhiều bỡ ngỡ, mọi người thông cảm giúp em nhé).  
