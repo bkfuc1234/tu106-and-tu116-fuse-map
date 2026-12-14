@@ -22,6 +22,6 @@
 -Nếu mọi người lo lắng tính bảo mật thì có thể dùng AI hoặc tự kiểm tra cũng được, code không dài lắm đâu(thật ra cái này là từ tool của bên [tu102-fuse-map](https://github.com/lx52534/tu102-fuse-map/tree/main) em nhờ Claude-AI viết lại cho tu106 với tu116, mọi người thông cảm, em không rành viết code về mảng này lắm:v)  
 -Sau đó chạy sẽ ra file ~/tu116_fuse_results/SEND_THIS_FILE.txt hoặc ~/tu106_fuse_results/SEND_THIS_FILE.txt, mọi người gửi qua github issue lên cho em là được ạ  
 
--Tình trạng dự án em để ở [STATUS](STATUS.md).  
+-Tình trạng dự án: chưa thể kết luận. 
 -Em xin chân thành cảm ơn sự giúp đỡ của mọi người  
 (Đây là lần đầu em tạo github repository nên còn nhiều bỡ ngỡ, mọi người thông cảm giúp em nhé).  
