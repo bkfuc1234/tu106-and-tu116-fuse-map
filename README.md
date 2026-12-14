@@ -1,5 +1,5 @@
 # tu106-and-tu116-fuse-map: Tìm cách mở xuất hình và pcie gen 3 cho 30hx và 40hx
--Xin chào mọi người, như tiêu đề thì em đang tìm cách để mở khóa xuát hình và pcie gen 3 cho 30hx và 40hx.  
+-Xin chào mọi người, như tiêu đề thì em đang kiểm tra tính khả thi của việc mở khóa xuát hình, pcie gen 3 và thay đổi device id cho 30hx và 40hx.  
 -Từ nghiên cứu của Kate về mở khóa tính năng của CMP 170HX [Using voltage glitching to unleash the A100 in my mining card](https://blog.kate.land/posts/using-voltage-glitching-to-unlock-the-a100/), thì em đoán rằng ta có thể mở khóa xuất hình và pcie gen 3 thông qua "fuseless fuse".  
 -Về chi tiết cách thức để mở khóa thì em xin phép không giải thích vì nó khá dài vả lại em cũng chưa hiểu hết các chi tiết về chủ đề này. Nếu mọi người muốn tìm hiểu thì có thể đọc blog của Kate [Using voltage glitching to unleash the A100 in my mining card](https://blog.kate.land/posts/using-voltage-glitching-to-unlock-the-a100/) hoặc xem video này [Tricking an NVIDIA GPU Into Hacking Itself
 ](https://www.youtube.com/watch?v=CDCFbqKgI_w).  
@@ -8,13 +8,13 @@
 -Em ưu tiên card "chính đạo" trước ạ(gtx 1660, 1660 super, 1660 ti, ...; rtx 2060, 2060 super, 2070, ...). Nhưng nếu mọi người dùng 30hx/40hx thì cũng có thể gửi được nhé.  
 
 # Mục tiêu của repo này:
--Chứng minh tính khả thi của dự án thông qua việc chứng minh các fuse liên quan đến nhân xuất hình, pcie và device id là fuseless fuse.  
+-Chứng minh tính khả thi của dự án thông qua việc chứng minh các tính năng như: nhân xuất hình, pcie, device id,... được trỏ đến bởi fuseless fuse.  
 -Là tài liệu tham khảo sau này cho những ai có hứng thú với dự án này
 
 # Hưỡng dẫn
 *Windows  
 -Đầu tiên mọi người tải công cụ ssdiag ở trên trang [nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker), nó ở phần Releases ấy ạ.  
--Sau đó chạy lệnh này trên cmd(chạy dưới quyền admin): “ssdiag-x86_64-windows-x.x.x.exe --fuserows --fuse-window --fuse-json fuse.json”(cái chỗ chữ x mọi người thay bằng phiên bản của ssdiag nhé nhé).  
+-Sau đó chạy lệnh này trên cmd(chạy dưới quyền admin): “ssdiag-x86_64-windows-x.x.x.exe --fuserows --fuse-window --fuse-json fuse.json”(cái chỗ chữ x mọi người thay bằng phiên bản của ssdiag nhé).  
 -Nó sẽ tạo ra file fuse.json, mọi người gửi lên github issue là được ạ  
 
 *Linux  
