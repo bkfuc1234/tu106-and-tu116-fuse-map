@@ -20,7 +20,9 @@
 *Linux  
 -Đầu tiên mọi người tải file tu106_dump.sh hoặc tu116_dump.sh  
 -Nếu mọi người lo lắng tính bảo mật thì có thể dùng AI hoặc tự kiểm tra cũng được, code không dài lắm đâu(thật ra cái này là từ tool của bên [tu102-fuse-map](https://github.com/lx52534/tu102-fuse-map/tree/main) em nhờ Claude-AI viết lại cho tu106 với tu116, mọi người thông cảm, em không rành viết code về mảng này lắm:v)  
--Sau đó chạy sẽ ra file ~/tu116_fuse_results/SEND_THIS_FILE.txt hoặc ~/tu106_fuse_results/SEND_THIS_FILE.txt, mọi người gửi qua github issue lên cho em là được ạ  
+-Chạy lệnh chmod +x ./tu1x6_fuse_dump.sh.    
+-Chạy lệnh sudo ./tu1x6_fuse_dump.sh.  
+-Sau đó nó sẽ ra file ~/tu116_fuse_results/SEND_THIS_FILE.txt hoặc ~/tu106_fuse_results/SEND_THIS_FILE.txt, mọi người gửi qua github issue lên cho em là được ạ  
 
 -Tình trạng dự án: chưa thể kết luận. 
 -Em xin chân thành cảm ơn sự giúp đỡ của mọi người  
