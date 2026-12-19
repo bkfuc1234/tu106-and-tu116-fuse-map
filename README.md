@@ -11,7 +11,10 @@
 -Chứng minh tính khả thi của dự án thông qua việc chứng minh các tính năng như: nhân xuất hình, pcie, device id,... được trỏ đến bởi fuseless fuse.  
 -Là tài liệu tham khảo sau này cho những ai có hứng thú với dự án này.  
 
-# Tình trạng dự án: chưa thể kết luận.  
+# Tình trạng dự án: unlock pcie gen 3 là có thể trên 40hx
+-Cảm ơn vmc_minh đã cung cấp fuse của 40hx và các con rtx cho bọn em
+-Cảm ơn Cyridd[https://github.com/Cyridd] đã decode được các fuse của 40hx[https://github.com/Cyridd/cmpunlocker/blob/main/docs/research/PCIE_GEN3_CMP40HX_RESEARCH.md].
+-Từ decode của Cyridd thì có thể thấy các chức năng liên quan đên pcie gen 3 đều được "fuseless fuse" trỏ vào
 
 # Hưỡng dẫn
 *Windows  
